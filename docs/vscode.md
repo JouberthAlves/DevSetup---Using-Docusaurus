@@ -10,6 +10,10 @@ One editor: **Visual Studio Code**. Quiet theme, JetBrains Mono, format on save 
 Cursor is a VS Code fork and reads the same settings. Put the same JSON at `%APPDATA%\Cursor\User\settings.json` and install the extensions with `cursor --install-extension`. Remote extensions use the `anysphere.*` ids there.
 :::
 
+:::tip Match the work PC exactly
+[VS Code: work PC snapshot](./vscode-work-pc.md) has the exact extension list, versions and `settings.json` from my work PC, with copy-paste install scripts.
+:::
+
 ## 1. Install
 
 ```powershell

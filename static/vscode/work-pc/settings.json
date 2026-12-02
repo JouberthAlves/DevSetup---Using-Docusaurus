@@ -1,0 +1,94 @@
+{
+  /* --- ESTÉTICA E UI --- */
+  "workbench.colorTheme": "One Dark Pro Night Flat",
+  "window.autoDetectColorScheme": false,
+  "workbench.preferredDarkColorTheme": "One Dark Pro Night Flat",
+  "oneDarkPro.editorTheme": "One Dark Pro Night Flat",
+
+  "workbench.colorCustomizations": {
+    "[One Dark Pro Night Flat]": {
+      "editorCursor.foreground": "#ffffffb5",
+    },
+  },
+
+  "workbench.iconTheme": "symbols",
+  "workbench.productIconTheme": "fluent-icons",
+  "editor.fontFamily": "JetBrains Mono, Fira Code, monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.8,
+  "editor.minimap.enabled": false,
+  "editor.renderLineHighlight": "gutter",
+  "editor.renderWhitespace": "all",
+  "workbench.startupEditor": "none",
+  "workbench.activityBar.location": "top",
+  "workbench.panel.showLabels": false,
+  "workbench.reduceMotion": "off",
+  "explorer.compactFolders": false,
+
+  /* --- AUTO COMPLETE E LINGUAGENS --- */
+  "editor.suggestSelection": "first",
+  "vsintellicode.modifyConfigOnFocus": false,
+  "javascript.suggest.autoImports": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "editor.acceptSuggestionOnEnter": "on",
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true,
+  },
+
+  /* --- FORMATAÇÃO (PRETTIER) --- */
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "prettier.singleQuote": true,
+  "prettier.jsxSingleQuote": true,
+  "prettier.semi": false,
+  "prettier.tabWidth": 2,
+  "editor.tabSize": 2,
+
+  /* --- ORGANIZAÇÃO DO EXPLORER --- */
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "package.json": ".eslint*, prettier*, tsconfig*, vite*, pnpm-, bun.lockb, nest, package-lock*",
+    "tailwind.config.": "tailwind.config, postcss.config*",
+    ".env": ".env*",
+  },
+  "explorer.sortOrder": "foldersNestsFiles",
+  "explorer.confirmDelete": false,
+
+  /* --- TERMINAL E ARQUIVOS --- */
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "files.autoSave": "afterDelay",
+  "files.associations": {
+    "*.css": "css",
+    ".env*": "dotenv",
+  },
+  "editor.wordWrap": "bounded",
+  "editor.wordWrapColumn": 90,
+  "liveServer.settings.CustomBrowser": "chrome",
+  "workbench.browser.openLocalhostLinks": false,
+
+  /* --- GIT --- */
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.ignoreRebaseWarning": true,
+
+  /* --- EXTENSÕES --- */
+  "powermode.enabled": true,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "javascript": false,
+  },
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.hideOnboarding": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "chat.viewSessions.enabled": false,
+  "explorer.confirmDragAndDrop": false,
+}

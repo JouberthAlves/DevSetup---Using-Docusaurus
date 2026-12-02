@@ -1,0 +1,15 @@
+anthropic.claude-code
+chrmarti.regex
+esbenp.prettier-vscode
+mechatroner.rainbow-csv
+miguelsolorio.min-theme
+miguelsolorio.symbols
+ms-azuretools.vscode-containers
+ms-vscode-remote.remote-containers
+ms-vscode.live-server
+prisma.prisma
+ritwickdey.liveserver
+streetsidesoftware.code-spell-checker
+streetsidesoftware.code-spell-checker-portuguese-brazilian
+zainchen.json
+zhuangtongfa.material-theme
